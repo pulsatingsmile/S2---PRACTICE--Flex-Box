@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+
+        .container{
+            margin: 1rem;
+            padding: 0;
+        }
+
+        header {
+            color: white;
+            box-shadow:inset 0 4px 12px  #0077ea;
+            background-color:  #1e90ff;
+            height: 7vh;
+            padding-left: 1rem;
+            display: flex;
+            align-items: center;
+            border-radius: 0.5rem;
+        }
+
+        footer{
+            color: white;
+            box-shadow:inset 0 4px 12px  #1d44b8;
+            background-color: #4169e1;
+            height: 7vh;
+            padding-left: 1rem;
+            display: flex;
+            flex-grow: 1;
+            align-items: center;
+            border-radius: 0.5rem;
+        }
+
+        .middle{
+            padding: 1rem 0 1rem 0;
+            height: 80vh;
+            display: flex;
+            flex-direction: row;
+            gap: 1rem;
+        }
+
+        .middle .main{
+            border-radius: 0.5rem;
+            padding: 0.5rem;
+            color: white;
+            box-shadow: inset 0px 4px 12px  #2f8d59;
+            background-color: #3cb371;
+            display: flex;
+            flex-direction: row;
+            flex-grow: 3;
+            flex-wrap: wrap;
+        }
+
+        .middle .sidebar{
+            border-radius: 0.5rem;
+            padding: 0.5rem;
+            color: white;
+            box-shadow: inset 0px 4px 12px  #e02200;
+            background-color: #ff6347;
+            display: flex;
+            flex-direction: row;
+            flex-grow: 1;
+        }
+
+        .main .item  {
+            height: 150px;
+            width: calc((100% / 3) - 2rem);
+            margin: 1rem;
+            border-radius: 0.5rem;
+            box-shadow: inset 0px 4px 12px  #226741;
+            background-color: #137740;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .main .head{
+            width: 100%;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>header</header>
+
+        <div class="middle">
+            <section class="main">
+                <div class="head">main</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+                <div class="item">item</div>
+            </section>
+            
+            <section class="sidebar">sidebar</section>
+        </div>
+
+        <footer>footer</footer>
+    </div>
+</body>
+</html>
